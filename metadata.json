@@ -1,0 +1,6 @@
+{
+  "name": "Christmas Gift Tag & Card Maker",
+  "description": "Customize layouts, festive motifs, greetings & To/From backs for printable 100% vector Christmas gift tags and cards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
